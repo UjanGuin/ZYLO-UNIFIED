@@ -239,8 +239,6 @@ HTML_PAGE = """
         body {
             font-family: 'Inter', sans-serif;
             background: linear-gradient(45deg, #1a1a2e, #16213e, #0f3460);
-            background-size: 400% 400%;
-            animation: gradientBG 15s ease infinite;
             margin: 0;
             padding: 0;
             height: 100dvh;
@@ -250,12 +248,6 @@ HTML_PAGE = """
             display: flex;
             justify-content: center;
             align-items: center;
-        }
-
-        @keyframes gradientBG {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
         }
 
         /* --- Auth Screen --- */
